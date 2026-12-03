@@ -6,7 +6,6 @@ services:
     ports: ["8761:8761"]
     environment:
       JAVA_OPTS: "-Xms64m -Xmx384m"
-    mem_limit: 512m
     networks: [goa]
 
 networks:
