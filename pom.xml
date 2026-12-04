@@ -46,7 +46,7 @@
 		<java.version>21</java.version>
 		<deploy>${project.artifactId}-${project.version}</deploy>
 		<!-- coverage report -->
-		<jacoco.version>0.8.14</jacoco.version>
+		<jacoco.version>0.8.16</jacoco.version>
 		<!-- Official Plugin Sonar -->
 		<sonar-maven-plugin-version>5.5.0.6356</sonar-maven-plugin-version>
 		<!-- Spring cloud -->
