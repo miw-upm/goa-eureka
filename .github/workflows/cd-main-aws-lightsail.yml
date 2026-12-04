@@ -1,4 +1,4 @@
-name: CD. AWS Lightsail
+name: CD
 on:
   push:
     branches:
@@ -6,7 +6,7 @@ on:
 
 jobs:
   cd:
-    name: Build & Push GitHub Package & Deploy on AWS Lightsail
+    name: Build & Push GitHub Package & Deploy
     runs-on: ubuntu-22.04
 
     steps:
@@ -81,7 +81,7 @@ jobs:
             fi
 
             echo "🚀 Levantando servicios"
-            docker start goa-user goa-engagement goa-support
+            docker start goa-user goa-engagement goa-support goa-billing
             echo "⏳ Esperando a GOA User"
             for i in $(seq 1 12); do
               sleep 10
