@@ -48,7 +48,7 @@
 		<!-- coverage report -->
 		<jacoco.version>0.8.16</jacoco.version>
 		<!-- Official Plugin Sonar -->
-		<sonar-maven-plugin-version>5.5.0.6356</sonar-maven-plugin-version>
+		<sonar-maven-plugin-version>5.9.0.7382</sonar-maven-plugin-version>
 		<!-- Spring cloud -->
 		<spring-cloud.version>2026.0.0</spring-cloud.version>
 	</properties>
