@@ -8,7 +8,7 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>3.5.16</version>
+		<version>4.2.0</version>
 		<relativePath/>
 	</parent>
 
@@ -50,7 +50,7 @@
 		<!-- Official Plugin Sonar -->
 		<sonar-maven-plugin-version>5.5.0.6356</sonar-maven-plugin-version>
 		<!-- Spring cloud -->
-		<spring-cloud.version>2025.0.1</spring-cloud.version>
+		<spring-cloud.version>2026.0.0</spring-cloud.version>
 	</properties>
 
 	<dependencies>
