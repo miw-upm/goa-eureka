@@ -2,10 +2,9 @@ services:
   goa-eureka:
     build: .
     image: goa-eureka:latest
-    restart: always
     ports: ["8761:8761"]
-    environment:
-      JAVA_OPTS: "-Xms64m -Xmx384m"
+    mem_limit: 512m
+    memswap_limit: 1024m
     networks: [goa]
 
 networks:
