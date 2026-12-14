@@ -47,9 +47,9 @@ jobs:
       - name: 🚀 Deploy to AWS Lightsail
         uses: appleboy/ssh-action@v1.2.5
         with:
-          host: ${{ secrets.AWS_LIGHTSAIL_IP_MAIN }}
-          username: ${{ secrets.AWS_LIGHTSAIL_USER_MAIN }}
-          key: ${{ secrets.AWS_LIGHTSAIL_SSH_KEY_MAIN }}
+          host: 34.246.233.225
+          username: ubuntu
+          key: ${{ secrets.AWS_LIGHTSAIL_SSH_KEY }}
           script: |
             echo ${{ secrets.GHCR_PERSONAL_ACCESS_TOKEN }} | docker login ghcr.io -u ${{ github.actor }} --password-stdin
             
@@ -62,8 +62,9 @@ jobs:
               --memory 512m \
               --memory-swap 1024m \
               -e SPRING_PROFILES_ACTIVE=prod \
-              -e EUREKA_USER=${{ secrets.EUREKA_USER }} \
-              -e EUREKA_PASSWORD=${{ secrets.EUREKA_PASSWORD }} \
+              -e GOA_ENV=main \
+              -e AWS_ACCESS_KEY_ID="${{ secrets.AWS_SSM_ACCESS_KEY_ID_MAIN }}" \
+              -e AWS_SECRET_ACCESS_KEY="${{ secrets.AWS_SSM_SECRET_ACCESS_KEY_MAIN }}" \
               ghcr.io/${{ env.REPOSITORY }}:latest
 
             docker stop goa-gateway goa-engagement goa-user goa-support goa-billing || true

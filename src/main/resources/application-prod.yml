@@ -1,5 +1,7 @@
 spring:
+  config:
+    import: "aws-parameterstore:/goa/${GOA_ENV}/"
   security:
     user:
-      name: ${EUREKA_USER}
+      name: ${EUREKA_USERNAME}
       password: ${EUREKA_PASSWORD}
